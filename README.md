@@ -1,16 +1,60 @@
-# How-to-add-a-custom-view-to-a-hole-in-the-Blazor-doughnut-charts
+# How to Add a Custom View Inside a Blazor Doughnut Chart Hole
 
-This article explains how to add a custom view to a hole in Blazor doughnut chart.
+## Overview
 
-**Integrate Custom View in Doughnut Chart Hole for Blazor Chart**
+This sample demonstrates how to display custom HTML content inside the center hole of a Syncfusion [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) doughnut chart. The implementation uses an accumulation chart configured as a doughnut chart and places an annotation within the series region to render custom UI content in the chart center.
 
-[Blazor chart](https://www.syncfusion.com/blazor-components/blazor-charts) provide the support to add custom view to a hole in doughnut chart. This can be achieved by using[Annotations](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartAnnotation.html).
+By using chart annotations, developers can enrich doughnut charts with images, icons, KPI indicators, navigation controls, or other custom elements. This approach allows important contextual information to be displayed prominently without affecting the chart's underlying data visualization.
 
-Annotations are texts, shapes, or images that are used to highlight a specific region of interest in a chart. The [AccumulationChartAnnotation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartAnnotation.html) property allows to add annotations to the chart. Specify the element that needs to be displayed in the accumulation chart area by using the [Content](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartAnnotation.html#Syncfusion_Blazor_Charts_AccumulationChartAnnotation_Content) property of the annotation.
+## Features
 
-The following code example illustrates how to add an image link into the hole of doughnut chart.
+- **Custom Doughnut center content** - Demonstrates how to display custom content within the hollow center of a Doughnut Chart.
+- **Center view customization** - Adds text, images, icons, or other visual elements to enhance the chart's presentation.
+- **Rich data visualization** - Combines chart data with contextual information to provide a more meaningful user experience.
+- **Dynamic content display** - Supports updating the center content based on application data or user interactions.
+- **Improved information visibility** - Highlights key metrics, totals, percentages, or summary values directly within the chart.
+- **Custom template integration** - Demonstrates how to render personalized UI elements inside the doughnut hole area.
+- **Enhanced dashboard design** - Creates visually appealing dashboards by utilizing the otherwise unused center space.
+- **Interactive user experience** - Combines custom center content with chart features such as tooltips, legends, and data labels.
+- **Syncfusion Doughnut Chart integration** - Showcases customization capabilities available in the Syncfusion Blazor Doughnut Chart component.
 
-**Index.razor**
+## Prerequisites
+
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
+
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`DoughnutView.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `DoughnutView.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## Code example
+
+**Home.razor**
 
 ```cshtml
 
@@ -64,11 +108,11 @@ The following screenshot illustrates the output of the above code snippet.
 
 ![](/custom-view-in-doughnut-hole.png) 
  
-**Conclusion**
+## Conclusion
 
-I hope you enjoyed learning how to add a custom view inside the hole of a doughnut chart using the Blazor Chart Component.
+We hope you enjoyed learning how to add a custom view inside the hole of a doughnut chart using the Blazor Chart Component.
 
-You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://blazor.syncfusion.com/documentation/chart/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=bootstrap5) to understand how to create and manipulate data.
+You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://help.syncfusion.com/chart-sdk/blazor/charts/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to understand how to create and manipulate data.
 
 For current customers, you can check out our components from the [License and Downloads](https://www.syncfusion.com/sales/teamlicense) page. If you are new to Syncfusion, you can try our 30-day [free trial](https://www.syncfusion.com/downloads/blazor) to check out our other controls.
 
